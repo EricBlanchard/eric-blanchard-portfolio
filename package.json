@@ -35,7 +35,7 @@
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.64.1",
     "@storybook/addon-a11y": "^10.6.9",
-    "@storybook/addon-docs": "^10.6.9",
+    "@storybook/addon-docs": "^11.0.2",
     "@storybook/addon-vitest": "^10.6.9",
     "@storybook/nextjs-vite": "^10.6.9",
     "@tailwindcss/turbopack": "^4",
